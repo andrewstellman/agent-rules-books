@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Added a new `Applied Software Project Management` rule set based on the book by Andrew Stellman and Jennifer Greene, covering transparency, vision and scope, Wideband Delphi estimation, scheduling, reviews and inspections, requirements and use cases, change control, testing, and project leadership.
+- Added a new `Learning Agile` rule set based on the book by Andrew Stellman and Jennifer Greene, covering the agile values and principles plus Scrum, XP, Lean, and Kanban in comprehensive depth, with the central bias against cargo-culting practices over their values.
+- Added full, `mini`, and `nano` releases for `applied-software-project-management` and `learning-agile`, plus workbench traceability and canonical workbench `full.md` symlinks.
+- Extended the library beyond code-level design into the project-management and process layer; updated the README release matrix and Books section with both rule sets.
+
 ## v0.5 - 2026-05-04
 
 Commit: [`01d1fab`](https://github.com/ciembor/agent-rules-books/commit/01d1fab)

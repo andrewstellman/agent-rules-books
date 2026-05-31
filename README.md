@@ -62,6 +62,8 @@ Metrics:
 | [The Pragmatic Programmer](the-pragmatic-programmer/) | [full](the-pragmatic-programmer/the-pragmatic-programmer.md) | 359 | 179 | 13398 B | [mini](the-pragmatic-programmer/the-pragmatic-programmer.mini.md) | 65 | 47 | 7165 B | [nano](the-pragmatic-programmer/the-pragmatic-programmer.nano.md) | 44 | 26 | 2263 B |
 | [Working Effectively with Legacy Code](working-effectively-with-legacy-code/) | [full](working-effectively-with-legacy-code/working-effectively-with-legacy-code.md) | 371 | 193 | 13817 B | [mini](working-effectively-with-legacy-code/working-effectively-with-legacy-code.mini.md) | 50 | 32 | 5707 B | [nano](working-effectively-with-legacy-code/working-effectively-with-legacy-code.nano.md) | 35 | 17 | 1792 B |
 | [Refactoring.Guru](refactoring-guru/) | [full](refactoring-guru/refactoring-guru.md) | 765 | 478 | 62561 B | [mini](refactoring-guru/refactoring-guru.mini.md) | 64 | 46 | 6287 B | [nano](refactoring-guru/refactoring-guru.nano.md) | 41 | 23 | 2593 B |
+| [Applied Software Project Management](applied-software-project-management/) | [full](applied-software-project-management/applied-software-project-management.md) | 602 | 211 | 35245 B | [mini](applied-software-project-management/applied-software-project-management.mini.md) | 58 | 35 | 5484 B | [nano](applied-software-project-management/applied-software-project-management.nano.md) | 40 | 20 | 2413 B |
+| [Learning Agile](learning-agile/) | [full](learning-agile/learning-agile.md) | 656 | 273 | 36437 B | [mini](learning-agile/learning-agile.mini.md) | 67 | 42 | 6220 B | [nano](learning-agile/learning-agile.nano.md) | 41 | 20 | 2461 B |
 
 ## Books List
 
@@ -148,6 +150,18 @@ The book describes a pragmatic approach to software development: responsibility,
 Author: [Michael Feathers](https://www.r7krecon.com/)
 
 The book explains how to safely change difficult, poorly tested code: characterization tests, seams, dependency breaking, sprout method, wrap method, and incremental risk reduction. This rule set is best for legacy work where the first goal is regaining control.
+
+### [Applied Software Project Management](https://www.oreilly.com/library/view/applied-software-project/0596009488/)
+
+Authors: [Andrew Stellman](https://stellman-greene.com/), [Jennifer Greene](https://stellman-greene.com/)
+
+The book covers the full project layer above the code: transparency, vision and scope, Wideband Delphi estimation, scheduling, reviews and inspections, use cases and requirements, change control, testing as conformance to requirements, and managing teams and outsourced work. This rule set is useful when an agent is planning work, gathering requirements, reviewing, testing, or making project-level decisions, and it fills the planning and process gap that the code-design rule sets do not cover.
+
+### [Learning Agile](https://www.oreilly.com/library/view/learning-agile/9781449363819/)
+
+Authors: [Andrew Stellman](https://stellman-greene.com/), [Jennifer Greene](https://stellman-greene.com/)
+
+The book treats agile as a mindset carried by values and principles rather than a checklist of ceremonies, and covers Scrum, XP, Lean, and Kanban in depth. This rule set is useful for iterative delivery and process decisions: last-responsible-moment design, sustainable pace, working software as the measure of progress, collective commitment, limiting work in progress, and adopting practices for their values instead of cargo-culting them.
 
 For choosing rule sets, skills, and delivery patterns, see [USAGE.md](docs/USAGE.md). For combining multiple books, see [COMPATIBILITY.md](docs/COMPATIBILITY.md). For the book extraction workflow, see [ADDING_THE_BOOK.md](docs/ADDING_THE_BOOK.md).
 
